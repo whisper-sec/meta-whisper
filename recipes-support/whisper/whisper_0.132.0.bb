@@ -43,8 +43,8 @@ python () {
 SRC_URI = "https://github.com/whisper-sec/whisper-cli/releases/download/v${PV}/whisper-linux-${WHISPER_GOARCH};downloadfilename=whisper;name=${WHISPER_GOARCH}"
 
 # Per-arch checksums for v${PV} (from the release checksums.txt, PGP-signed upstream).
-SRC_URI[arm64.sha256sum] = "d1c293c1d5d53e317f19e963a0eff8d661dd3aca2f978cbe653ffa8ec34dac84"
-SRC_URI[amd64.sha256sum] = "431336e42457cb24aa28b3f9961259314328b3f7717cca895c77f871b72d1930"
+SRC_URI[arm64.sha256sum] = "9788dad6d906871f163cb51fbfdd1f6fcd7907de50ba358d9fe4b09b7f6f617a"
+SRC_URI[amd64.sha256sum] = "d9e356c42efc17e22b4cfdefbae428957ffd80df7f7b46deba4e0ec56d1d7b8b"
 
 # The unpacked binary lands in WORKDIR on kirkstone-era releases and in UNPACKDIR on
 # scarthgap+; default UNPACKDIR to WORKDIR so do_install finds it on either.
